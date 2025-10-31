@@ -1,0 +1,14 @@
+<div class="container vh-100">
+    <div class="cardsContainer">
+        <div *ngFor="let product of products.value().products">
+            <div class="card">
+                <img [src]="product.thumbnail" class="card-img-top" alt="Product Image">
+                <div class="card-body">
+                    <h5 class="card-title">{{product.title}}</h5>
+                    <p class="card-text">Price: {{product.price}}</p>
+                    <p class="card-text">Description: {{product.description}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

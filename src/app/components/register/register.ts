@@ -11,7 +11,7 @@ import { Router } from '@angular/router';
 export class Register {
   alertMessage: string = '';
   alertType: 'success' | 'danger' | '' = '';
-  constructor(private router: Router) {}
+  constructor(public router: Router) {}
   userData = {
   name: '',
   email: '',

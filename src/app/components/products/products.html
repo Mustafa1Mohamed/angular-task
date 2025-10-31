@@ -1,7 +1,7 @@
 <div class="container vh-100">
-    <div class="cardsContainer">
-        <div *ngFor="let product of products.value().products">
-            <div class="card">
+    <div class="cardsContainer mt-5">
+        @for (product of products.value()?.products; track product.id) {
+            <div class="card mt-5">
                 <img [src]="product.thumbnail" class="card-img-top" alt="Product Image">
                 <div class="card-body">
                     <h5 class="card-title">{{product.title}}</h5>
@@ -9,6 +9,6 @@
                     <p class="card-text">Description: {{product.description}}</p>
                 </div>
             </div>
-        </div>
+        }
     </div>
 </div>

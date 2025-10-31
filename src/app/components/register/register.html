@@ -52,7 +52,10 @@
                 </div>
                 }
             </div>
-
+            <div>
+                Already have an account? <a style="cursor: pointer;" class="text-primary text-decoration-none"
+                    (click)="router.navigate(['login'])">Login</a>
+            </div>
             <button type="submit" class="btn btn-primary w-100" [disabled]="loginForm.invalid">
                 Register
             </button>
